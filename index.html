@@ -75,7 +75,7 @@ function show(d) {
   else { $("ph").src = url; }
   $("dl").href = url;
   $("dl").download = name;
-  CAPTION = d.caption || "";
+  CAPTION = "";   // no caption text on the share page (photo only); was: d.caption
   if (CAPTION) {
     $("capbox").hidden = false;
     $("cap").textContent = CAPTION;
